@@ -10,9 +10,13 @@ Join our public Slack channel to see the bot in action:
 
 ## ✨ Features
 
-- **Automatic Welcome Messages:** Welcomes new members when they join a configured Slack channel.
-- **Secret Codeword:** Responds to the `!secret` message with a hidden welcome message.
-- **Automatic Emoji Reactions:** Adds a 🎉 reaction to welcome messages.
+1. **Automatic Welcome Messages:** Welcomes new members whenever they join the configured Slack channel.
+
+2. **Secret Codeword (`!secret`):** Responds to a special hidden command with an exclusive welcome message.
+
+3. **Automatic Emoji Reactions:** Adds a 🎉 reaction to welcome messages to make the experience more interactive.
+
+4. **Personal Welcome DM:** Automatically sends new members a private welcome message with a friendly greeting and information about the community.
 
 ## 🛠️ Tech Stack
 

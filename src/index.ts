@@ -16,6 +16,7 @@ const app = new App({
 
         if (event.channel === process.env.CHANNEL_ID) {
 
+            // Public welcome message
             const welcomeMessage = await client.chat.postMessage({
                 channel: event.channel,
                 text: `Welcome to our channel, <@${event.user}>! 🎉 We're glad you're here!`
@@ -28,6 +29,23 @@ const app = new App({
                     timestamp: welcomeMessage.ts,
                     name: "tada"
                 });
+            }
+
+            // FEATURE 4: Send a personal welcome DM
+            try {
+                const dm = await client.conversations.open({
+                    users: event.user
+                });
+
+                if (dm.channel?.id) {
+                    await client.chat.postMessage({
+                        channel: dm.channel.id,
+                        text: `Hey <@${event.user}>! 👋 Welcome aboard! We're excited to have you here. Feel free to introduce yourself and explore the community. Have fun! 🚀`
+                    });
+                }
+
+            } catch (error) {
+                app.logger.error("Could not send welcome DM:", error);
             }
 
         }
