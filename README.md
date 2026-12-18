@@ -1,7 +1,12 @@
 
-# Slack Welcome Bot 🎉
 
 A Slack bot built with **Node.js, TypeScript, and Slack Bolt** as part of the Hack Club Advent Challenge.
+
+## 🔗 Slack Channel
+
+Join our public Slack channel to see the bot in action:
+
+[Open Slack Channel](https://hackclub.enterprise.slack.com/archives/C0CTRK0LZQB)
 
 ## ✨ Features
 
